@@ -3,7 +3,7 @@ function App() {
   return (
     <>
     <div>
-      <Plan name ="Ranu" />
+      <Plan name ="Archanas" />
     </div>
     </>
   )
